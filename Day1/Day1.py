@@ -1,8 +1,10 @@
 import fileinput
 
+import tools
+
 numbers = [0] * 1000
 
-input = fileinput.input("Input1.txt")
+input = tools.input()
 for num in input:
   numbers[int(num)] += 1
 

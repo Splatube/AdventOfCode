@@ -1,4 +1,6 @@
-instructions = open("input.txt").read()
+import tools
+
+instructions = tools.input()
 waypoints = ("roygbv"*10000)[1:]
 distance = 0
 for instruction in instructions:
